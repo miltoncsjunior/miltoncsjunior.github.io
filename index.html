@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milton Coutinho — Tecnologia e Eficiência Operacional</title>
+  <meta
+    name="description"
+    content="Profissional de tecnologia com foco em arquitetura de software, segurança e eficiência operacional para seguros, transportes e saúde."
+  />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Milton Coutinho — Tecnologia e Eficiência Operacional" />
+  <meta
+    property="og:description"
+    content="Soluções digitais estáveis, seguras e orientadas a valor operacional para seguros, transportes e saúde."
+  />
+  <meta property="og:image" content="./static/logo.png" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="./static/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./static/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./static/favicon-16x16.png">
+  <link rel="manifest" href="./static/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bonheur+Royale&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("mc_theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = savedTheme || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./style/global.css" />
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-identity" aria-label="Milton Coutinho — Início">
+        <span class="brand-logo" aria-hidden="true">
+          <svg
+            version="1.0"
+            xmlns="http://www.w3.org/2000/svg"
+            width="38"
+            height="38"
+            viewBox="725.399 601.388 594.801 651.712"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <g transform="translate(0.000000,2048.000000) scale(0.100000,-0.100000)" stroke="none">
+              <path fill="#282cb8" d="M12360 14228 c-85 -117 -222 -307 -305 -423 -83 -115 -176 -244 -207 -286 l-57 -77 121 -103 c271 -232 491 -531 658 -899 l57 -125 262 -3 c143 -1 261 0 261 2 0 3 -21 64 -46 137 -116 334 -288 648 -503 916 l-81 101 -2 487 -3 486 -155 -213z"/>
+              <path fill="#4c50d9" d="M9982 14460 c-381 -32 -743 -131 -1101 -301 -134 -64 -331 -177 -331 -191 0 -5 66 -100 146 -211 l147 -203 139 77 c573 317 1268 409 1890 248 223 -57 510 -175 689 -281 l76 -45 149 204 c82 112 149 208 149 214 0 14 -162 108 -320 184 -315 153 -616 243 -960 290 -141 19 -523 28 -673 15z"/>
+              <path fill="#6164c7" d="M7738 13145 c-117 -158 -250 -416 -322 -623 -44 -128 -118 -423 -142 -567 -26 -157 -27 -736 -1 -940 81 -650 323 -1185 762 -1685 180 -204 375 -372 638 -546 311 -206 547 -337 1157 -636 l405 -199 85 38 c143 63 803 396 1008 507 538 295 844 521 1117 826 279 312 488 662 620 1040 39 113 118 422 130 508 l7 52 -263 -2 -263 -3 -17 -87 c-71 -362 -222 -691 -468 -1018 -78 -103 -286 -317 -406 -415 -244 -201 -625 -425 -1261 -743 l-281 -140 -289 145 c-774 388 -1145 620 -1422 887 -333 320 -594 779 -691 1211 -59 263 -55 179 -61 1355 l-5 1085 -37 -50z"/>
+              <path class="logo-mc-black" fill="#000000" d="M7963 12753 c3 -1864 0 -1758 67 -2020 73 -280 238 -613 399 -803 l46 -54 5 1489 5 1490 130 -180 c71 -99 220 -301 330 -450 110 -148 281 -380 380 -514 99 -134 339 -457 533 -718 194 -261 358 -483 365 -494 6 -10 15 -18 19 -17 7 3 108 138 452 603 572 775 829 1123 936 1266 69 92 179 240 245 330 l120 164 8 -230 c4 -126 5 -795 3 -1485 l-6 -1255 40 45 c61 68 182 252 239 363 90 176 168 397 205 578 29 140 36 300 36 793 l0 490 -25 26 c-13 14 -47 81 -75 150 -127 308 -282 547 -501 770 -46 47 -117 113 -158 145 l-74 59 -34 -39 c-19 -22 -116 -152 -216 -288 -100 -137 -310 -423 -466 -635 -157 -213 -383 -522 -503 -687 -121 -165 -222 -301 -226 -302 -4 -1 -59 70 -122 159 -119 167 -154 215 -480 656 -107 145 -248 336 -313 425 -307 420 -427 583 -622 847 -116 157 -330 448 -474 648 -145 199 -265 362 -267 362 -3 0 -3 -759 -1 -1687z"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-signature">Milton Coutinho</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#setores" class="nav-link">Setores</a>
+        <a href="#competencia" class="nav-link">Competências</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Alternar entre modo claro e modo escuro"
+          title="Alternar tema (Light / Dark)"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- 1. HERO -->
+    <section class="section hero-section" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <p class="eyebrow">Tecnologia · Operação</p>
+        <h1 id="hero-title" class="hero-title">
+          Tecnologia aplicada a operações críticas — com rigor técnico, segurança e valor de negócio.
+        </h1>
+        <p class="hero-subtitle">
+          Atuo na interseção entre arquitetura de software, eficiência operacional e visão de negócios
+          para <strong>seguros, transportes e saúde</strong>, transformando processos complexos em
+          soluções digitais estáveis, seguras e orientadas a indicadores.
+        </p>
+        <div class="hero-actions">
+          <a href="#sobre" class="btn btn-primary">Conhecer minha atuação</a>
+          <a href="#contato" class="btn btn-secondary">Vamos conversar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SOBRE -->
+    <section class="section section-alt" id="sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Posicionamento e Trajetória</p>
+          <h2 id="sobre-title" class="section-title">Sobre Milton Coutinho</h2>
+        </div>
+
+        <div class="sobre-grid">
+          <div class="sobre-text">
+            <p>
+              Sou profissional de tecnologia focado em converter problemas operacionais em soluções
+              digitais com impacto mensurável. Minha atuação combina leitura de negócio, governança
+              de processos e execução técnica sólida para ambientes em que continuidade, confiabilidade
+              e precisão são essenciais.
+            </p>
+            <p>
+              Com base em <strong>São Bernardo do Campo (SP)</strong>, trajetória ligada à
+              <strong>NewTi Soluções em Sistemas</strong>, formação pela
+              <strong>Universidade Metodista de São Paulo</strong> e atualização contínua em competencia
+              e segurança, priorizo soluções que reduzem atritos operacionais e protegem dados e
+              fluxos críticos sem adicionar complexidade desnecessária.
+            </p>
+          </div>
+
+          <div class="pillars-list">
+            <article class="card pillar-card">
+              <h3 class="card-title">Setores-alvo</h3>
+              <p class="card-text">Seguros, Transportes e Saúde — segmentos de alta exigência operacional.</p>
+            </article>
+            <article class="card pillar-card">
+              <h3 class="card-title">Eixo técnico</h3>
+              <p class="card-text">Desenvolvimento de Sistemas, Observabilidade e Segurança.</p>
+            </article>
+            <article class="card pillar-card">
+              <h3 class="card-title">Eixo executivo</h3>
+              <p class="card-text">Eficiência Operacional, Previsibilidade e Retorno de Negócio.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SETORES -->
+    <section class="section" id="setores" aria-labelledby="setores-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Desafios Operacionais</p>
+          <h2 id="setores-title" class="section-title">Setores de Atuação</h2>
+          <p class="section-lead">
+            Operações de alta exigência demandam sistemas resilientes, rastreabilidade e dados
+            confiáveis para decisões rápidas.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="card">
+            <h3 class="card-title">Transportes e Logística</h3>
+            <p class="card-text">
+              Estruturação e evolução de aplicações e fluxos operacionais para elevar visibilidade
+              de indicadores, integração de processos, controle de custos e eficiência de rota e
+              operação.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Seguros</h3>
+            <p class="card-text">
+              Construção de soluções digitais com foco em estabilidade, integridade de informações,
+              conformidade e segurança em operações sensíveis.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Saúde</h3>
+            <p class="card-text">
+              Desenvolvimento de sistemas voltados à organização de dados, continuidade operacional e
+              proteção rigorosa de informações críticas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMPETÊNCIA & CREDIBILIDADE -->
+    <section class="section section-alt" id="competencia" aria-labelledby="competencia-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Competências Técnicas e Credibilidade</p>
+          <h2 id="competencia-title" class="section-title">Engenharia, Segurança e Evolução Contínua</h2>
+          <p class="section-lead">
+            Uno visão de produto e negócio à prática em arquitetura de software, segurança de
+            aplicações e observabilidade.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="card">
+            <h3 class="card-title">Desenvolvimento Web, Mobile e APIs</h3>
+            <p class="card-text">
+              Aplicações e serviços construídos com <strong>Java / Spring Boot</strong>,
+              <strong>APIs REST</strong>, <strong>React / TypeScript</strong> e
+              <strong>React Native</strong>, com foco em manutenibilidade e escalabilidade.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Segurança e Confiabilidade</h3>
+            <p class="card-text">
+              Atenção a autenticação e controle de acesso, isolamento de dados, proteção contra
+              vulnerabilidades em aplicações e APIs, validação de entradas e boas práticas de
+              segurança (incluindo <em>guardrails</em> em sistemas com IA).
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Automação, Dados e Monitoramento</h3>
+            <p class="card-text">
+              Suporte a <strong>CI/CD</strong>, testes automatizados, persistência de dados e
+              <strong>monitoramento de infraestrutura e disponibilidade</strong> para sustentar
+              operações estáveis.
+            </p>
+          </article>
+        </div>
+
+        <div class="credibility-box card">
+          <h3 class="card-title">Validação e Capacitação Contínua</h3>
+          <p class="card-text">
+            Certificações técnicas em <strong>Spring Boot</strong>, <strong>APIs REST</strong>,
+            <strong>Spring + React</strong> e <strong>React Native</strong>, aliadas a recomendação
+            profissional em <strong>Desenvolvimento de Negócios</strong> (Prof. MBA Me. Estevão
+            Barros).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTATO -->
+    <section class="section" id="contato" aria-labelledby="contato-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Conexões e Projetos</p>
+          <h2 id="contato-title" class="section-title">Vamos conversar sobre tecnologia e operação</h2>
+          <p class="section-lead">
+            Aberto a conexões estratégicas, projetos de tecnologia, consultoria técnica,
+            desenvolvimento de software, segurança e eficiência operacional.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card">
+            <h3 class="card-title">Canais Oficiais</h3>
+            <ul class="contact-list">
+              <li>
+                <strong>LinkedIn:</strong>
+                <a
+                  href="https://www.linkedin.com/in/miltoncsjunior/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  linkedin.com/in/miltoncsjunior
+                </a>
+              </li>
+              <li>
+                <strong>Localidade:</strong>
+                <span>São Bernardo do Campo — SP</span>
+              </li>
+              <li>
+                <strong>Setores de foco:</strong>
+                <span>Seguros, Transportes e Saúde</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form card" id="contact-form" novalidate>
+            <!-- Campo honeypot anti-spam -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Website</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+              <label for="nome">Nome completo *</label>
+              <input type="text" id="nome" name="nome" required placeholder="Seu nome" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail profissional *</label>
+              <input type="email" id="email" name="email" required placeholder="voce@empresa.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="assunto">Setor ou tema de interesse</label>
+              <select id="assunto" name="assunto">
+                <option value="Desenvolvimento de software">Desenvolvimento de software</option>
+                <option value="Segurança e Confiabilidade">Segurança e Confiabilidade</option>
+                <option value="Transportes e Logística">Transportes e Logística</option>
+                <option value="Seguros">Seguros</option>
+                <option value="Saúde">Saúde</option>
+                <option value="Consultoria / Oportunidade">Consultoria / Oportunidade</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="4"
+                required
+                placeholder="Descreva brevemente o contexto, desafio operacional ou oportunidade..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo brand-logo-sm" aria-hidden="true">
+          <svg
+            version="1.0"
+            xmlns="http://www.w3.org/2000/svg"
+            width="30"
+            height="30"
+            viewBox="725.399 601.388 594.801 651.712"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <g transform="translate(0.000000,2048.000000) scale(0.100000,-0.100000)" stroke="none">
+              <path fill="#282cb8" d="M12360 14228 c-85 -117 -222 -307 -305 -423 -83 -115 -176 -244 -207 -286 l-57 -77 121 -103 c271 -232 491 -531 658 -899 l57 -125 262 -3 c143 -1 261 0 261 2 0 3 -21 64 -46 137 -116 334 -288 648 -503 916 l-81 101 -2 487 -3 486 -155 -213z"/>
+              <path fill="#4c50d9" d="M9982 14460 c-381 -32 -743 -131 -1101 -301 -134 -64 -331 -177 -331 -191 0 -5 66 -100 146 -211 l147 -203 139 77 c573 317 1268 409 1890 248 223 -57 510 -175 689 -281 l76 -45 149 204 c82 112 149 208 149 214 0 14 -162 108 -320 184 -315 153 -616 243 -960 290 -141 19 -523 28 -673 15z"/>
+              <path fill="#6164c7" d="M7738 13145 c-117 -158 -250 -416 -322 -623 -44 -128 -118 -423 -142 -567 -26 -157 -27 -736 -1 -940 81 -650 323 -1185 762 -1685 180 -204 375 -372 638 -546 311 -206 547 -337 1157 -636 l405 -199 85 38 c143 63 803 396 1008 507 538 295 844 521 1117 826 279 312 488 662 620 1040 39 113 118 422 130 508 l7 52 -263 -2 -263 -3 -17 -87 c-71 -362 -222 -691 -468 -1018 -78 -103 -286 -317 -406 -415 -244 -201 -625 -425 -1261 -743 l-281 -140 -289 145 c-774 388 -1145 620 -1422 887 -333 320 -594 779 -691 1211 -59 263 -55 179 -61 1355 l-5 1085 -37 -50z"/>
+              <path class="logo-mc-black" fill="#000000" d="M7963 12753 c3 -1864 0 -1758 67 -2020 73 -280 238 -613 399 -803 l46 -54 5 1489 5 1490 130 -180 c71 -99 220 -301 330 -450 110 -148 281 -380 380 -514 99 -134 339 -457 533 -718 194 -261 358 -483 365 -494 6 -10 15 -18 19 -17 7 3 108 138 452 603 572 775 829 1123 936 1266 69 92 179 240 245 330 l120 164 8 -230 c4 -126 5 -795 3 -1485 l-6 -1255 40 45 c61 68 182 252 239 363 90 176 168 397 205 578 29 140 36 300 36 793 l0 490 -25 26 c-13 14 -47 81 -75 150 -127 308 -282 547 -501 770 -46 47 -117 113 -158 145 l-74 59 -34 -39 c-19 -22 -116 -152 -216 -288 -100 -137 -310 -423 -466 -635 -157 -213 -383 -522 -503 -687 -121 -165 -222 -301 -226 -302 -4 -1 -59 70 -122 159 -119 167 -154 215 -480 656 -107 145 -248 336 -313 425 -307 420 -427 583 -622 847 -116 157 -330 448 -474 648 -145 199 -265 362 -267 362 -3 0 -3 -759 -1 -1687z"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-signature brand-signature-sm">Milton Coutinho</span>
+      </div>
+      <p class="footer-tagline">
+        Tecnologia e Eficiência Operacional para Seguros, Transportes e Saúde.
+      </p>
+      <p class="footer-copy">© Milton Coutinho. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="./script/global.js"></script>
+</body>
+</html>
