@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Milton Coutinho — Tecnologia e Eficiência Operacional</title>
+  <title>Milton Coutinho — Product Ownership &amp; Engenharia de Software</title>
   <meta
     name="description"
-    content="Profissional de tecnologia com foco em arquitetura de software, segurança e eficiência operacional para seguros, transportes e saúde."
+    content="O produto certo, construído do jeito certo. Product Ownership e Engenharia de Software para startups, PMEs e operações críticas em seguros, transportes e saúde."
   />
 
+  <!-- Open Graph / Compartilhamento -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Milton Coutinho — Tecnologia e Eficiência Operacional" />
+  <meta property="og:title" content="Milton Coutinho — Product Ownership &amp; Engenharia de Software" />
   <meta
     property="og:description"
-    content="Soluções digitais estáveis, seguras e orientadas a valor operacional para seguros, transportes e saúde."
+    content="Unindo visão estratégica de negócios e produto (PO) com engenharia de software para eliminar ruídos entre negócio e código."
   />
   <meta property="og:image" content="./static/logo.png" />
 
@@ -29,6 +30,7 @@
     rel="stylesheet"
   />
 
+  <!-- Previne flash de tema incorreto antes da renderização -->
   <script>
     (function () {
       try {
@@ -45,6 +47,7 @@
   <link rel="stylesheet" href="./style/global.css" />
 </head>
 <body>
+  <!-- HEADER FIXO -->
   <header class="site-header" id="topo">
     <div class="container header-inner">
       <a href="#inicio" class="brand-identity" aria-label="Milton Coutinho — Início">
@@ -69,9 +72,10 @@
       </a>
 
       <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
-        <a href="#sobre" class="nav-link">Sobre</a>
-        <a href="#setores" class="nav-link">Setores</a>
-        <a href="#competencia" class="nav-link">Competências</a>
+        <a href="#problema-solucao" class="nav-link">Abordagem</a>
+        <a href="#frentes" class="nav-link">Frentes</a>
+        <a href="#competencia" class="nav-link">Competência</a>
+        <a href="#cases" class="nav-link">Cases</a>
         <a href="#contato" class="nav-link">Contato</a>
       </nav>
 
@@ -103,178 +107,289 @@
   </header>
 
   <main id="inicio">
-    <!-- 1. HERO -->
+    <!-- 1. HERO SECTION -->
     <section class="section hero-section" aria-labelledby="hero-title">
       <div class="container hero-content">
-        <p class="eyebrow">Tecnologia · Operação</p>
+        <p class="eyebrow">Product Ownership · Engenharia de Software · Eficiência Operacional</p>
         <h1 id="hero-title" class="hero-title">
-          Tecnologia aplicada a operações críticas — com rigor técnico, segurança e valor de negócio.
+          O produto certo, construído do jeito certo — unindo visão de negócios e engenharia de software.
         </h1>
         <p class="hero-subtitle">
-          Atuo na interseção entre arquitetura de software, eficiência operacional e visão de negócios
-          para <strong>seguros, transportes e saúde</strong>, transformando processos complexos em
-          soluções digitais estáveis, seguras e orientadas a indicadores.
+          Ajudo startups em crescimento, PMEs, consultorias de TI e operações críticas
+          (<strong>seguros, transportes e saúde</strong>) a tirar produtos do papel, destravar
+          backlogs e eliminar ruídos entre negócio e tecnologia, com foco em estabilidade,
+          segurança e resultado mensurável.
         </p>
         <div class="hero-actions">
-          <a href="#sobre" class="btn btn-primary">Conhecer minha atuação</a>
-          <a href="#contato" class="btn btn-secondary">Vamos conversar</a>
+          <a href="#contato" class="btn btn-primary">Agendar conversa de diagnóstico</a>
+          <a href="#frentes" class="btn btn-secondary">Explorar como atuo</a>
         </div>
       </div>
     </section>
 
-    <!-- 2. SOBRE -->
-    <section class="section section-alt" id="sobre" aria-labelledby="sobre-title">
+    <!-- 2. PROBLEMA VS. SOLUÇÃO -->
+    <section class="section section-alt" id="problema-solucao" aria-labelledby="problema-title">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">Posicionamento e Trajetória</p>
-          <h2 id="sobre-title" class="section-title">Sobre Mim</h2>
+          <p class="eyebrow">Alinhamento sem Ruídos</p>
+          <h2 id="problema-title" class="section-title">Onde a maioria dos projetos digitais perde tempo e margem</h2>
+          <p class="section-lead">
+            Quando produto e engenharia falam línguas diferentes, o custo aparece em retrabalho,
+            escopo difuso e atrasos no lançamento.
+          </p>
+        </div>
+
+        <div class="comparison-grid">
+          <article class="card comparison-card comparison-problem">
+            <span class="card-badge badge-muted">O Cenário de Atrito</span>
+            <h3 class="card-title">Quando negócio e código atuam desconectados</h3>
+            <ul class="feature-list">
+              <li>Requisitos vagos que geram idas e vindas constantes entre stakeholders e desenvolvimento.</li>
+              <li>Priorização baseada em achismos em vez de impacto operacional e viabilidade técnica real.</li>
+              <li>Entregas lentas ou frágeis em ambientes que exigem confiabilidade, rastreabilidade e segurança.</li>
+            </ul>
+          </article>
+
+          <article class="card comparison-card comparison-solution">
+            <span class="card-badge badge-accent">Minha Abordagem (PO + Código)</span>
+            <h3 class="card-title">Tradução direta entre meta de negócio e arquitetura</h3>
+            <ul class="feature-list">
+              <li>Converto objetivos estratégicos em escopo claro, critérios de aceite objetivos e roadmap executável.</li>
+              <li>Antecipo gargalos técnicos e de integração ainda no desenho da solução, evitando refatorações caras.</li>
+              <li>Garanto software sustentável, seguro e alinhado à rotina operacional real.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FRENTES DE ATUAÇÃO / SERVIÇOS -->
+    <section class="section" id="frentes" aria-labelledby="frentes-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Frentes de Atuação</p>
+          <h2 id="frentes-title" class="section-title">Como posso apoiar sua operação ou produto</h2>
+          <p class="section-lead">
+            Atuação flexível para estruturar iniciativas do zero, acelerar times em andamento ou
+            assumir frentes críticas de produto e engenharia.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="card service-card">
+            <span class="card-step">01 · Discovery &amp; MVP</span>
+            <h3 class="card-title">Product Discovery e Estruturação de MVP</h3>
+            <p class="card-text">
+              Transformação de ideias ou gargalos operacionais em um roadmap priorizado e
+              executável. Definição de escopo mínimo viável com clareza de regras de negócio,
+              integrações e riscos técnicos antes de escalar o investimento.
+            </p>
+          </article>
+
+          <article class="card service-card">
+            <span class="card-step">02 · Product Ownership</span>
+            <h3 class="card-title">Product Owner / Gestão de Backlog com Visão Técnica</h3>
+            <p class="card-text">
+              Refinamento contínuo de backlog, priorização orientada a valor e alinhamento próximo
+              com times de engenharia e stakeholders — gerando previsibilidade de entregas, redução de
+              ruídos em sprints e foco no que move indicadores.
+            </p>
+          </article>
+
+          <article class="card service-card">
+            <span class="card-step">03 · Engenharia &amp; Confiabilidade</span>
+            <h3 class="card-title">Arquitetura, Evolução e Confiabilidade de Sistemas</h3>
+            <p class="card-text">
+              Apoio técnico e de produto na concepção e evolução de aplicações web, mobile e APIs
+              (<strong>Java / Spring Boot</strong>, <strong>APIs REST</strong>,
+              <strong>React / TypeScript</strong>, <strong>React Native</strong>), automação
+              (<strong>CI/CD</strong>), observabilidade e boas práticas de segurança.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DUPLA COMPETÊNCIA & CREDENCIAIS -->
+    <section class="section section-alt" id="competencia" aria-labelledby="competencia-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Diferencial Competitivo</p>
+          <h2 id="competencia-title" class="section-title">Por que unir Product Ownership e domínio técnico muda o jogo</h2>
         </div>
 
         <div class="sobre-grid">
           <div class="sobre-text">
             <p>
-              Sou profissional de tecnologia focado em converter problemas operacionais em soluções
-              digitais com impacto mensurável. Minha atuação combina leitura de negócio, governança
-              de processos e execução técnica sólida para ambientes em que continuidade, confiabilidade
-              e precisão são essenciais.
+              Um Product Owner que domina código, arquitetura, APIs, bancos de dados e segurança não
+              apenas escreve histórias — ele <strong>valida viabilidade na hora</strong>, negocia
+              trade-offs reais com o time técnico e protege a operação contra decisões frágeis.
             </p>
             <p>
-              Com base em <strong>São Bernardo do Campo (SP)</strong>, trajetória ligada à
-              <strong>NewTi Soluções em Sistemas</strong>, formação pela
-              <strong>Universidade Metodista de São Paulo</strong> e atualização contínua em competencia
-              e segurança, priorizo soluções que reduzem atritos operacionais e protegem dados e
-              fluxos críticos sem adicionar complexidade desnecessária.
+              Ao mesmo tempo, um desenvolvedor com visão de negócio não constrói apenas
+              funcionalidades isoladas: ele entrega <strong>soluções que resolvem gargalos de
+              processo, custo e margem</strong>. Com base em <strong>São Bernardo do Campo (SP)</strong>,
+              trajetória ligada à <strong>NewTi Soluções em Sistemas</strong> e formação pela
+              <strong>Universidade Metodista de São Paulo</strong>, atuo em ambientes onde precisão,
+              continuidade e segurança não são opcionais.
             </p>
           </div>
 
           <div class="pillars-list">
             <article class="card pillar-card">
-              <h3 class="card-title">Setores-alvo</h3>
-              <p class="card-text">Seguros, Transportes e Saúde — segmentos de alta exigência operacional.</p>
+              <h3 class="card-title">Negócio e Operação</h3>
+              <p class="card-text">
+                Foco em eficiência operacional, governança de regras de negócio e setores exigentes
+                como <strong>seguros, transportes e saúde</strong>.
+              </p>
             </article>
             <article class="card pillar-card">
-              <h3 class="card-title">Eixo técnico</h3>
-              <p class="card-text">Desenvolvimento de Sistemas, Observabilidade e Segurança.</p>
-            </article>
-            <article class="card pillar-card">
-              <h3 class="card-title">Eixo executivo</h3>
-              <p class="card-text">Eficiência Operacional, Previsibilidade e Retorno de Negócio.</p>
+              <h3 class="card-title">Engenharia e Segurança</h3>
+              <p class="card-text">
+                Experiência e atualização em <strong>Java / Spring Boot</strong>,
+                <strong>APIs REST</strong>, <strong>React / TypeScript</strong>,
+                <strong>React Native</strong>, <strong>CI/CD</strong>, monitoramento e segurança de aplicações.
+              </p>
             </article>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- 3. SETORES -->
-    <section class="section" id="setores" aria-labelledby="setores-title">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Desafios Operacionais</p>
-          <h2 id="setores-title" class="section-title">Setores de Atuação</h2>
-          <p class="section-lead">
-            Operações de alta exigência demandam sistemas resilientes, rastreabilidade e dados
-            confiáveis para decisões rápidas.
-          </p>
-        </div>
-
-        <div class="cards-grid-3">
-          <article class="card">
-            <h3 class="card-title">Transportes e Logística</h3>
-            <p class="card-text">
-              Estruturação e evolução de aplicações e fluxos operacionais para elevar visibilidade
-              de indicadores, integração de processos, controle de custos e eficiência de rota e
-              operação.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3 class="card-title">Seguros</h3>
-            <p class="card-text">
-              Construção de soluções digitais com foco em estabilidade, integridade de informações,
-              conformidade e segurança em operações sensíveis.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3 class="card-title">Saúde</h3>
-            <p class="card-text">
-              Desenvolvimento de sistemas voltados à organização de dados, continuidade operacional e
-              proteção rigorosa de informações críticas.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. COMPETÊNCIA & CREDIBILIDADE -->
-    <section class="section section-alt" id="competencia" aria-labelledby="competencia-title">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow">Competências Técnicas e Credibilidade</p>
-          <h2 id="competencia-title" class="section-title">Engenharia, Segurança e Evolução Contínua</h2>
-          <p class="section-lead">
-            Uno visão de produto e negócio à prática em arquitetura de software, segurança de
-            aplicações e observabilidade.
-          </p>
-        </div>
-
-        <div class="cards-grid-3">
-          <article class="card">
-            <h3 class="card-title">Desenvolvimento Web, Mobile e APIs</h3>
-            <p class="card-text">
-              Aplicações e serviços construídos com <strong>Java / Spring Boot</strong>,
-              <strong>APIs REST</strong>, <strong>React / TypeScript</strong> e
-              <strong>React Native</strong>, com foco em manutenibilidade e escalabilidade.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3 class="card-title">Segurança e Confiabilidade</h3>
-            <p class="card-text">
-              Atenção a autenticação e controle de acesso, isolamento de dados, proteção contra
-              vulnerabilidades em aplicações e APIs, validação de entradas e boas práticas de
-              segurança (incluindo <em>guardrails</em> em sistemas com IA).
-            </p>
-          </article>
-
-          <article class="card">
-            <h3 class="card-title">Automação, Dados e Monitoramento</h3>
-            <p class="card-text">
-              Suporte a <strong>CI/CD</strong>, testes automatizados, persistência de dados e
-              <strong>monitoramento de infraestrutura e disponibilidade</strong> para sustentar
-              operações estáveis.
-            </p>
-          </article>
-        </div>
-
+        <!-- TODO: Revisar se manter a seção de credibilidade
         <div class="credibility-box card">
-          <h3 class="card-title">Validação e Capacitação Contínua</h3>
+          <h3 class="card-title">Credenciais, Certificações e Validação</h3>
           <p class="card-text">
             Certificações técnicas em <strong>Spring Boot</strong>, <strong>APIs REST</strong>,
             <strong>Spring + React</strong> e <strong>React Native</strong>, aliadas a recomendação
             profissional em <strong>Desenvolvimento de Negócios</strong> (Prof. MBA Me. Estevão
             Barros).
           </p>
-        </div>
+        </div> -->
       </div>
     </section>
 
-    <!-- 5. CONTATO -->
-    <section class="section" id="contato" aria-labelledby="contato-title">
+    <!-- 5. CASES DE IMPACTO & PROVA SOCIAL -->
+    <section class="section" id="cases" aria-labelledby="cases-title">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">Conexões e Projetos</p>
-          <h2 id="contato-title" class="section-title">Vamos conversar sobre tecnologia e operação</h2>
+          <p class="eyebrow">Cases e Setores Críticos</p>
+          <h2 id="cases-title" class="section-title">Soluções aplicadas a operações de alta exigência</h2>
           <p class="section-lead">
-            Aberto a conexões estratégicas, projetos de tecnologia, consultoria técnica,
-            desenvolvimento de software, segurança e eficiência operacional.
+            Contexto operacional, decisões de produto e engenharia e o impacto prático gerado na
+            rotina do negócio.
+          </p>
+        </div>
+
+        <div class="cases-grid">
+          <!-- CASE 1: SEGUROS -->
+          <article class="card case-card">
+            <span class="card-badge badge-accent">Seguros · Gestão de Frotas · Integridade &amp; Rastreabilidade</span>
+            <h3 class="card-title">Plataforma de Gestão de Apólices e Movimentação de Frotas</h3>
+
+            <div class="case-block">
+              <h4>O Desafio Operacional</h4>
+              <p>
+                Operações de seguro de frotas que movimentam <strong>dezenas de veículos por dia</strong>
+                exigem controle rigoroso de vigências e rastreabilidade contínua dos equipamentos
+                vinculados. Processos baseados em planilhas e fluxos manuais aumentam o risco de
+                divergências cadastrais, atrasos na atualização e <strong>falta de cobertura</strong>
+                em momentos críticos.
+              </p>
+            </div>
+
+            <div class="case-block">
+              <h4>Atuação (Produto + Engenharia)</h4>
+              <p>
+                Concepção e desenvolvimento de plataforma para centralizar o ciclo de vida das
+                apólices e dos ativos segurados, estruturando regras de negócio para adesão, exclusão
+                e substituição de equipamentos, controle de vigência, histórico auditável e
+                validações de integridade e segurança das informações.
+              </p>
+            </div>
+
+            <div class="case-impact">
+              <h4>Impacto Gerado</h4>
+              <ul class="impact-list">
+                <li>Substituição de planilhas e processos manuais</li>
+                <li>Visibilidade imediata dos ativos e vigências</li>
+                <li>Eliminação dos riscos de falta de cobertura</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- CASE 2: TRANSPORTES -->
+          <article class="card case-card">
+            <span class="card-badge badge-accent">Transportes &amp; Logística · Operação de Montadora · KPIs</span>
+            <h3 class="card-title">Plataforma de Controle Operacional e Monitoramento de Pátio para Montadora</h3>
+
+            <div class="case-block">
+              <h4>O Desafio Operacional</h4>
+              <p>
+                A gestão de <strong>centenas de veículos por dia</strong> em uma operação de montadora
+                demanda coordenação precisa entre entrada, movimentação interna, armazenagem e
+                expedição. Sem acompanhamento contínuo e indicadores estruturados, surgem gargalos de
+                fluxo, tempo excessivo de permanência e dificuldade para identificar oportunidades de
+                melhoria na capacidade produtiva e ocupacional.
+              </p>
+            </div>
+
+            <div class="case-block">
+              <h4>Atuação (Produto + Engenharia)</h4>
+              <p>
+                Estruturação e evolução de plataforma para monitorar continuamente cada veículo ao
+                longo de todo o ciclo operacional — da entrada e movimentação ao armazenamento e
+                expedição — consolidando <strong>KPIs de capacidade produtiva, ocupação e pontos de
+                melhoria</strong> para apoiar decisões rápidas.
+              </p>
+            </div>
+
+            <div class="case-impact">
+              <h4>Impacto Gerado</h4>
+              <ul class="impact-list">
+                <li>Redução no tempo de estacionamento, movimentação, armazenamento e liberação de veículos</li>
+                <li>Redução de avarias na operação de pátio</li>
+                <li>Redução do consumo de combustível e da emissão de CO₂</li>
+                <li>Redução da mão de obra envolvida na movimentação de veículos</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- COMPLEMENTO SETORIAL: SAÚDE -->
+        <article class="card health-card">
+          <div class="health-card-content">
+            <span class="card-badge badge-muted">Saúde · Continuidade &amp; Proteção de Dados</span>
+            <h3 class="card-title">Sistemas para Operações de Saúde</h3>
+            <p class="card-text">
+              Desenvolvimento e estruturação de soluções voltadas à organização de dados,
+              continuidade operacional, rastreabilidade de fluxos e proteção rigorosa de informações
+              críticas e sensíveis.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. CTA FINAL & CONTATO -->
+    <section class="section section-alt" id="contato" aria-labelledby="contato-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Próximo Passo</p>
+          <h2 id="contato-title" class="section-title">Vamos estruturar sua próxima entrega com clareza e segurança</h2>
+          <p class="section-lead">
+            Seja para destravar um produto em andamento, estruturar um MVP, assumir frentes de
+            PO/produto com base técnica ou avaliar minha atuação para projetos e posições
+            estratégicas, vamos conversar de forma direta e objetiva.
           </p>
         </div>
 
         <div class="contact-grid">
           <div class="contact-info card">
-            <h3 class="card-title">Canais Oficiais</h3>
+            <h3 class="card-title">Modelos de Atuação e Canais</h3>
             <ul class="contact-list">
+              <li>
+                <strong>Formatos:</strong>
+                <span>Consultoria de Produto / Discovery, PO Técnico, Estruturação de MVP ou Projetos sob demanda.</span>
+              </li>
               <li>
                 <strong>LinkedIn:</strong>
                 <a
@@ -287,11 +402,11 @@
               </li>
               <li>
                 <strong>Localidade:</strong>
-                <span>São Bernardo do Campo — SP</span>
+                <span>São Bernardo do Campo — SP (Atuação remota e híbrida)</span>
               </li>
               <li>
                 <strong>Setores de foco:</strong>
-                <span>Seguros, Transportes e Saúde</span>
+                <span>Seguros, Transportes / Logística e Saúde</span>
               </li>
             </ul>
           </div>
@@ -314,31 +429,30 @@
             </div>
 
             <div class="form-group">
-              <label for="assunto">Setor ou tema de interesse</label>
+              <label for="assunto">Objetivo da conversa</label>
               <div class="select-wrapper">
                 <select id="assunto" name="assunto">
-                  <option value="Desenvolvimento de software">Desenvolvimento de software</option>
-                  <option value="Segurança e Confiabilidade">Segurança e Confiabilidade</option>
-                  <option value="Transportes e Logística">Transportes e Logística</option>
-                  <option value="Seguros">Seguros</option>
-                  <option value="Saúde">Saúde</option>
-                  <option value="Consultoria / Oportunidade">Consultoria / Oportunidade</option>
-                </select>
+                  <option value="Diagnóstico de Produto / MVP">Diagnóstico de Produto / Estruturação de MVP</option>
+                  <option value="Product Owner / Gestão de Backlog">Product Owner / Gestão de Backlog com Visão Técnica</option>
+                  <option value="Arquitetura e Desenvolvimento">Arquitetura e Desenvolvimento de Software</option>
+                  <option value="Projeto ou Vaga (Recrutamento / Consultoria)">Projeto ou Oportunidade (Recrutador / Consultoria)</option>
+                  <option value="Operações em Seguros, Transportes ou Saúde">Operações em Seguros, Transportes ou Saúde</option>
+              </select>
               </div>
             </div>
 
             <div class="form-group">
-              <label for="mensagem">Mensagem *</label>
+              <label for="mensagem">Contexto ou desafio *</label>
               <textarea
                 id="mensagem"
                 name="mensagem"
                 rows="4"
                 required
-                placeholder="Descreva brevemente o contexto, desafio operacional ou oportunidade..."
+                placeholder="Conte brevemente sobre o produto, gargalo operacional ou projeto que deseja estruturar..."
               ></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+            <button type="submit" class="btn btn-primary btn-block">Solicitar conversa de diagnóstico</button>
             <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -370,7 +484,8 @@
         <span class="brand-signature brand-signature-sm">Milton Coutinho</span>
       </div>
       <p class="footer-tagline">
-        Tecnologia e Eficiência Operacional para Seguros, Transportes e Saúde.
+        Product Ownership &amp; Engenharia de Software — conectando estratégia de negócio e execução
+        técnica em Seguros, Transportes e Saúde.
       </p>
       <p class="footer-copy">© Milton Coutinho. Todos os direitos reservados.</p>
     </div>
