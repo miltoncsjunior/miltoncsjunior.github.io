@@ -265,10 +265,30 @@ a:hover {
 }
 
 .hero-section {
+    position: relative;
+    overflow: hidden;
+    --x: 50%;
+    --y: 50%;
     padding: 5.5rem 0 4.5rem;
 }
 
+.hero-glow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(450px circle at var(--x, 50%) var(--y, 50%), rgba(91, 99, 211, 0.22), transparent 70%);
+    transition: opacity 0.2s ease;
+    z-index: 0;
+}
+
+[data-theme="dark"] .hero-glow {
+    background: radial-gradient(450px circle at var(--x, 50%) var(--y, 50%), rgba(124, 132, 242, 0.25), transparent 70%);
+}
+
 .hero-content {
+    position: relative;
+    z-index: 1;
+    transition: transform 0.15s ease-out;
     max-width: 840px;
 }
 

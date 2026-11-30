@@ -6,6 +6,23 @@
   const mainNav = document.getElementById("main-nav");
   const contactForm = document.getElementById("contact-form");
   const formFeedback = document.getElementById("form-feedback");
+  const hero = document.getElementById("hero");
+  const heroContent = document.getElementById("heroContent");
+
+  if (hero && heroContent) {
+    hero.addEventListener("mousemove", (e) => {
+      const rect = hero.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      hero.style.setProperty("--x", `${x}px`);
+      hero.style.setProperty("--y", `${y}px`);
+    });
+
+    hero.addEventListener("mouseleave", () => {
+      hero.style.setProperty("--x", "50%");
+      hero.style.setProperty("--y", "50%");
+    });
+  }
 
   function syncThemeIcon(theme) {
     if (!themeIcon) return;
